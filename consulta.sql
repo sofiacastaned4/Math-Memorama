@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS memorama_db;
+USE memorama_db;
+
+CREATE TABLE resultados (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    jugador VARCHAR(100) NOT NULL,
+    movimientos INT NOT NULL,
+    tiempo INT NOT NULL,
+    fecha DATETIME DEFAULT CURRENT_TIMESTAMP
+);
